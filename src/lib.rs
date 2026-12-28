@@ -18,3 +18,5 @@ mod tests {
     }
     #[test] fn empty() { assert!(schedule(0, vec![]).is_empty()); }
 }
+
+pub mod network;

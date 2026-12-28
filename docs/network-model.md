@@ -1,0 +1,3 @@
+# Deterministic network model
+
+Explicit input order is the logical schedule. Every step returns a reproducible outcome; a caller may use the existing seeded scheduler to generate ordered fault schedules. Partitions are symmetric; new sends and delivery attempts across blocked links drop. Queued messages also drop if either endpoint's incarnation has changed. Capacity and frame-size limits prevent runaway queues. Delivery is FIFO by explicit step; a failed delivery is not automatically retried. This is a fault model, not actual network transport or a proof of consensus. It does not model clocks, packet reordering, Byzantine nodes, durable mailboxes or actual process crashes.
